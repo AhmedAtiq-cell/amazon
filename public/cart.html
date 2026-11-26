@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amazon</title>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="shortcut icon" href="amazon_logo.png" type="image/x-icon">
+    <link rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="navbar">
+        <div class="nav-logo">
+            <div class="logo border"></div>
+        </div>
+        <div class="column border1">
+        <p class="deliver">Deliver to</p>
+        <div class="add-icon">
+        <i class="fa-solid fa-location-dot"></i>
+        <h4 class="location">Pakistan</h4>
+        </div>
+        </div>
+        <!--Search Options-->
+        <div class="search-bar">
+        <select name="" id="" class="options">
+            <option value="">All Departments</option>
+            <option value="">Arts & Crafts</option>
+            <option value="">Automative</option>
+            <option value="">Baby</option>
+            <option value="">Beauty and Personal Care</option>
+            <option value="">Books</option>
+            <option value="">Boys' Fashion</option>
+            <option value="">Computers</option>
+            <option value="">Deals</option>
+            <option value="">Digital Music</option>
+            <option value="">Electronics</option>
+            <option value="">Girls' Fashion</option>
+            <option value="">Health & Household</option>
+            <option value="">Home & Kitchen</option>
+            <option value="">Industrial & Scientific</option>
+            <option value="">Kindle Store</option>
+            <option value="">Luggage</option>
+            <option value="">Men's Fashion</option>
+            <option value="">Movies & TV</option>
+            <option value="">Music, CDs & Vinyl</option>
+            <option value="">Pet Supplies</option>
+            <option value="">Prime Video</option>
+            <option value="">Software</option>
+            <option value="">Sports and Outdoors</option>
+            <option value="">Tools & Home Improvement</option>
+            <option value="">Toys & Games</option>
+            <option value="">Video Games</option>
+            <option value="">Women's Fashion</option>
+        </select>
+        <input type="text" placeholder="Search Amazon" class="search">
+        <div class="search-icon">
+            <i class="fa-solid fa-magnifying-glass"></i>
+        </div>
+        </div>
+        <!-- language box -->
+        <div class="language-menu border1">
+            <img src="image1.png" alt="" class="flag">
+  <span class="english">EN  ▾</span>
+
+  <div class="other-languages">
+    <p class="change-lang">Change Language</p>
+    <label>
+        <input type="radio" name="lang" id="" checked>
+         English - EN
+        </label>
+        <label>
+            <input type="radio" name="lang" id="">
+    Español - ES
+    </label>
+    <label>
+        <input type="radio" name="lang" id="">
+    العربية - AR
+    </label>
+    <label>
+        <input type="radio" name="lang" id="">
+    Français - FR
+    </label>
+  </div>
+  </div>
+  <div class="account border1">
+    <p>Hello, sign in</p>
+    <h5>Accounts & Lists</h5>
+  </div>
+  <div class="arrowdown">
+    <p> ▾</p>
+  </div>
+  <div class="reord border1">
+    <p>&ensp;Returns</p>
+    <h5>&ensp;& Orders &ensp;</h5>
+  </div>
+  <div class="cart">
+    <i class="fa-solid fa-cart-shopping"></i>
+  </div>
+        </div>
+        <div class="object-lists">
+            <div class="all border">
+                <i class="fa-solid fa-bars"></i>
+                All
+            </div>
+            <div class="ops">
+                <p class="border"> Prime Video</p>
+                <p class="border">Coupons</p>
+                <p class="border">Customer Service</p>
+                <p class="border">Today's Deals</p>
+                <p class="border">Registry</p>
+                <p class="border">Gift Cards</p>
+                <p class="border">Sell</p>
+            </div>
+        </div>
+        </header>
+<main class="cart-page">
+    <section class="cart-content">
+        <h1>Shopping Cart</h1>
+
+        <!-- Products will appear here -->
+        <div id="cart-items"></div>
+
+        <!-- Total price of all products -->
+        <div class="cart-subtotal">
+            Subtotal: <strong id="cart-total">$0.00</strong>
+        </div>
+    </section>
+    <aside class="cart-summary">
+        <h2>
+            Subtotal:
+            <span id="summary-total">$0.00</span>
+        </h2>
+
+        <button id="buy-now" class="checkout-button">
+            Proceed to Buy
+        </button>
+    </aside>
+</main>
+        <footer>
+<div class="footer-links">
+    <div>
+        <h4>Get to Know Us</h4>
+        <a href="#">Careers</a>
+        <a href="#">Blog</a>
+        <a href="#">About Amazon</a>
+        <a href="#">Investor Relations</a>
+        <a href="#">Amazon Devices</a>
+        <a href="#">Amazon Science</a>
+    </div>
+
+    <div>
+        <h4>Make Money with Us</h4>
+        <a href="#">Sell products on Amazon</a>
+        <a href="#">Sell on Amazon Business</a>
+        <a href="#">Sell apps on Amazon</a>
+        <a href="#">Become an Affiliate</a>
+        <a href="#">Advertise Your Products</a>
+        <a href="#">Self-Publish with Us</a>
+        <a href="#">Host an Amazon Hub</a>
+        <a href="#">See More Make Money with Us</a>
+    </div>
+
+    <div>
+        <h4>Amazon Payment Products</h4>
+        <a href="#">Amazon Business Card</a>
+        <a href="#">Shop with Points</a>
+        <a href="#">Reload Your Balance</a>
+        <a href="#">Amazon Currency Converter</a>
+    </div>
+    <div>
+        <h4>Let Us Help You</h4>
+        <a href="#">Your Account</a>
+        <a href="#">Your Orders</a>
+        <a href="#">Shipping Rates & Policies</a>
+        <a href="#">Returns & Replacements</a>
+        <a href="#">Manage Your Content and Devices</a>
+        <a href="#">Help</a>
+    </div>
+</div>
+
+<div class="footer-region">
+    <div class="footer-logo"></div>
+
+    <button>◎ English</button>
+    <button>$ USD - U.S. Dollar</button>
+    <button>🇺🇸 United States</button>
+</div>
+
+<div class="services-directory">
+    <div>
+        <a href="#">Amazon Music</a>
+        <p>Stream millions<br>of songs</p>
+
+        <a href="#">Amazon Business</a>
+        <p>Everything For<br>Your Business</p>
+
+        <a href="#">IMDbPro</a>
+        <p>Get Info<br>Entertainment<br>Professionals Need</p>
+    </div>
+
+    <div>
+        <a href="#">Amazon Ads</a>
+        <p>Reach customers<br>wherever they<br>spend their time</p>
+
+        <a href="#">AmazonGlobal</a>
+        <p>Ship Orders<br>Internationally</p>
+
+        <a href="#">Kindle Direct Publishing</a>
+        <p>Indie Digital &<br>Print Publishing<br>Made Easy</p>
+
+        <a href="#">eero WiFi</a>
+        <p>Stream 4K Video<br>in Every Room</p>
+    </div>
+
+    <div>
+        <a href="#">6pm</a>
+        <p>Score deals<br>on fashion brands</p>
+
+        <a href="#">Amazon Web Services</a>
+        <p>Scalable Cloud<br>Computing<br>Services</p>
+
+        <a href="#">Prime Video Direct</a>
+        <p>Video Distribution<br>Made Easy</p>
+
+        <a href="#">Blink</a>
+        <p>Smart Security<br>for Every Home</p>
+    </div>
+
+    <div>
+        <a href="#">AbeBooks</a>
+        <p>Books, art<br>& collectibles</p>
+
+        <a href="#">Audible</a>
+        <p>Listen to Books &<br>Original Audio<br>Performances</p>
+
+        <a href="#">Shopbop</a>
+        <p>Designer<br>Fashion Brands</p>
+
+        <a href="#">Neighbors App</a>
+        <p>Real-Time Crime<br>& Safety Alerts</p>
+    </div>
+
+    <div>
+        <a href="#">ACX</a>
+        <p>Audiobook<br>Publishing<br>Made Easy</p>
+
+        <a href="#">Box Office Mojo</a>
+        <p>Find Movie<br>Box Office Data</p>
+
+        <a href="#">Woot!</a>
+        <p>Deals and<br>Shenanigans</p>
+
+        <a href="#">PillPack</a>
+        <p>Pharmacy<br>Simplified</p>
+    </div>
+
+    <div>
+        <a href="#">Sell on Amazon</a>
+        <p>Start a Selling<br>Account</p>
+
+        <a href="#">Goodreads</a>
+        <p>Book reviews<br>& recommendations</p>
+
+        <a href="#">Zappos</a>
+        <p>Shoes &<br>Clothing</p>
+    </div>
+
+    <div>
+        <a href="#">Veeqo</a>
+        <p>Shipping Software<br>Inventory<br>Management</p>
+
+        <a href="#">IMDb</a>
+        <p>Movies, TV<br>& Celebrities</p>
+
+        <a href="#">Ring</a>
+        <p>Smart Home<br>Security Systems</p>
+    </div>
+</div>
+
+<div class="footer-legal">
+    <div>
+        <a href="#">Conditions of Use</a>
+        <a href="#">Privacy Notice</a>
+        <a href="#">Consumer Health Data Privacy Disclosure</a>
+        <a href="#">Your Ads Privacy Choices</a>
+    </div>
+
+    <p>© 1996–2026, Amazon.com, Inc. or its affiliates</p>
+</div>
+
+</footer>
+<script src="./index.js"></script>
+</body>
+</html>
